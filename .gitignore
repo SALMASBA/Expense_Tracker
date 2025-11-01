@@ -1,0 +1,30 @@
+# Build & bin
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vscode/
+
+# Logs
+*.log
+
+# Database local
+*.mdf
+*.ldf
+
+# App settings locaux
+appsettings.Development.json
+appsettings.Local.json
+appsettings.json
+
+# Packages
+*.nupkg
+packages/
+
+# OS Files
+.DS_Store
+Thumbs.db
+ 
